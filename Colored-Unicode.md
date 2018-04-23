@@ -19,3 +19,10 @@
 * DOWN-POINTING SMALL RED TRIANGLE (&#x1F53D;)
 
 You can use plenty of unicode symbol (&#x1F680;) : [https://apps.timwhitlock.info/emoji/tables/unicode](https://apps.timwhitlock.info/emoji/tables/unicode)
+
+You can also use this workaround
+
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
+```
