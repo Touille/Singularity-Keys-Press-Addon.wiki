@@ -20,7 +20,8 @@
 
 You can use plenty of unicode symbol (&#x1F680;) : [https://apps.timwhitlock.info/emoji/tables/unicode](https://apps.timwhitlock.info/emoji/tables/unicode)
 
-You can also use this workaround
+
+You can also use this workaround for red and green text
 
 ```diff
 + this text is highlighted in green
