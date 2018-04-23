@@ -18,4 +18,4 @@
 * UP-POINTING SMALL RED TRIANGLE (&#x1F53C;)
 * DOWN-POINTING SMALL RED TRIANGLE (&#x1F53D;)
 
-You can use plenty of unicode symbol : [https://apps.timwhitlock.info/emoji/tables/unicode](https://apps.timwhitlock.info/emoji/tables/unicode)
+You can use plenty of unicode symbol (&#x1F680;) : [https://apps.timwhitlock.info/emoji/tables/unicode](https://apps.timwhitlock.info/emoji/tables/unicode)
