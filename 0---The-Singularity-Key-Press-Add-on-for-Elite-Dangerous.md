@@ -2,12 +2,12 @@
 
 **Quick Links**
 
-- A brief explanation for why we made this plugin
-- What it _"The Singularity Key-Press Add-On-Profile"_ does
-- Who is it for?
-- Download and Setup
-- Usage
-- list of the common keyboard shortcuts
-- list of the voice commands
-- Final thoughts & Some FAQS
-- What if I find a bug, or want to make a suggestion?
+1. A brief explanation for why we made this plugin
+1. What it _"The Singularity Key-Press Add-On-Profile"_ does
+1. Who is it for?
+1. Download and Setup
+1. Usage
+1. list of the common keyboard shortcuts
+1. list of the voice commands
+1. Final thoughts & Some FAQS
+1. What if I find a bug, or want to make a suggestion?
