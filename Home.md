@@ -9,7 +9,7 @@
 [Who is it for?](https://github.com/Touille/Singularity-Keys-Press-Addon/wiki/3.-Who-is-it-for%3F)  
 Download and Setup  
 [Usage](https://github.com/Touille/Singularity-Keys-Press-Addon/wiki/5.-Usage)  
-List of the common keyboard shortcuts  
+[List of the common keyboard shortcuts](https://github.com/Touille/Singularity-Keys-Press-Addon/wiki/6.-List-of-the-common-keyboard-shortcuts)  
 [List of the voice commands](https://github.com/Touille/Singularity-Keys-Press-Addon/wiki/7.-List-of-the-voice-commands)  
 [Final thoughts & Some FAQS](https://github.com/Touille/Singularity-Keys-Press-Addon/wiki/8.-Final-thoughts-&-Some-FAQS)  
 
